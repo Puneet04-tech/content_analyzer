@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App Features Guide</title>
+  <style>
+    body {
+      background: linear-gradient(125deg, #065a3e 0%, #5608cb 100%);
+      color: #222;
+      font-family: 'Segoe UI', 'Inter', Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .guide-container {
+      background:linear-gradient(120deg,#c2fcec 60%,#f0f0f0 100%);
+      color: #23272f;
+      border-radius: 22px;
+      box-shadow: 0 6px 32px 0 rgba(59,130,246,0.10), 0 1.5px 8px 0 rgba(16,185,129,0.08);
+      padding: 48px 38px 38px 38px;
+      max-width: 700px;
+      width: 98vw;
+      max-height: 92vh;
+      overflow-y: auto;
+      position: relative;
+      margin: 36px 0;
+      animation: fadeIn 0.5s;
+      border: 1.5px solid #e0e7ef;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .guide-title {
+      font-size: 2.1rem;
+      font-weight: 900;
+      margin-bottom: 20px;
+      color: #2563eb;
+      text-align: center;
+      letter-spacing: 0.5px;
+      text-shadow: 0 2px 12px #3b82f622;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+    .guide-title i {
+      font-size: 1.3em;
+      color: #60a5fa;
+      margin-right: 4px;
+    }
+    .close-btn {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      background: none;
+      border: none;
+      color: #3b82f6;
+      font-size: 1.7rem;
+      cursor: pointer;
+      font-weight: 900;
+      transition: color 0.2s;
+    }
+    .close-btn:hover {
+      color: #f093fb;
+    }
+    ul {
+      margin: 0 0 0 1.2em;
+      padding: 0;
+      list-style: disc;
+    }
+    ul.feature-list {
+      margin-top: 0;
+      margin-bottom: 18px;
+      padding-left: 1.5em;
+    }
+    ul.feature-list li {
+      padding-left: 0.2em;
+      position: relative;
+    }
+    ul.feature-list li::before {
+      content: "\2714 ";
+      color: #22c55e;
+      font-size: 1.1em;
+      position: absolute;
+      left: -1.3em;
+      top: 0.1em;
+    }
+    li {
+      margin-bottom: 12px;
+      font-size: 1.08rem;
+      line-height: 1.6;
+    }
+    .guide-tip {
+      margin-top: 22px;
+      font-size: 1.08rem;
+      opacity: 0.92;
+      background: linear-gradient(90deg,#f0f9ff 80%,#e0e7ef 100%);
+      border-left: 5px solid #3b82f6;
+      padding: 14px 22px;
+      border-radius: 10px;
+      box-shadow: 0 1.5px 8px #3b82f611;
+    }
+    .guide-section-divider {
+      border: none;
+      border-top: 2px dashed #60a5fa;
+      margin: 32px 0 24px 0;
+      opacity: 0.25;
+    }
+    @media (max-width: 700px) {
+      .guide-container {
+        padding: 18px 4vw 12px 4vw;
+      }
+      .guide-title {
+        font-size: 1.25rem;
+      }
+      .guide-problem-statement {
+        font-size: 0.98rem;
+        padding: 12px 8px 10px 8px !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="guide-container">
+    <div class="guide-problem-statement" style="background:linear-gradient(120deg,#e0eafc 60%,#cfdef3 100%);border-left:6px solid #3b82f6;padding:20px 22px 18px 22px;border-radius:12px;margin-bottom:28px;box-shadow:0 2px 12px #3b82f633;">
+      <div style="font-size:1.25rem;font-weight:800;color:#2563eb;margin-bottom:8px;letter-spacing:0.5px;">Project Problem Statement</div>
+      <div style="font-size:1.08rem;color:#222;line-height:1.7;">
+        <b>Project Overview:</b> Manual review of transcripts from spoken or written communication—such as doctor-patient conversations, interviews, or educational sessions—is often slow, error-prone, and impractical for large datasets, leading to missed insights and inefficiencies. This project introduces an advanced, interactive web-based platform that harnesses state-of-the-art natural language processing (NLP) to automatically extract, analyze, and visualize key linguistic features from transcripts. Users benefit from intuitive heatmaps, charts, and dashboards that reveal word frequency, part-of-speech (POS) distribution, tense usage, sentiment, and more. By transforming raw transcripts into actionable insights, the system empowers professionals in healthcare, education, and research to make data-driven decisions, improve workflow efficiency, and uncover hidden patterns. Designed for scalability, adaptability, and user-friendliness, this platform sets a new standard for transcript analysis across multiple domains.
+      </div>
+    </div>
+    <!-- Guide close button removed as per request -->
+    <div class="guide-title"><i>🛠️</i>App Features Guide</div>
+    <ul class="feature-list">
+      <li><b>Speech-to-Text (Transcription):</b> Converts spoken audio into written text using advanced models (e.g., Vosk, browser APIs). Supports multiple languages and file types.</li>
+      <li><b>Spam Detection:</b> Automatically detects and flags spam or irrelevant content in transcripts using custom logic and keyword analysis. Now includes spam score and percent, with visual feedback in analysis tab.</li>
+      <li><b>Content Analysis:</b> Analyzes transcripts for key metrics: word count, unique words, speaking speed, filler words, and more. Includes content quality metrics, diversity, and depth.</li>
+      <li><b>Readability Analysis:</b> Assesses transcript readability using Flesch Reading Ease and custom metrics, with clear scoring and level (Very Easy to Very Difficult).</li>
+      <li><b>Linguistic Analysis:</b> Evaluates vocabulary complexity, unique words, sentence types, tense distribution, and coherence. Visualizes linguistic features and vocabulary richness.</li>
+      <li><b>Structural Analysis:</b> Examines transcript structure, paragraphing, sentence length, and logical flow for improved clarity and organization.</li>
+      <li><b>Named Entity Recognition:</b> Detects and highlights people, organizations, locations, and dates using pattern matching and dictionary lookups. Entities are visually marked in the transcript view.</li>
+      <li><b>Summarization:</b> Generates concise summaries of transcripts, highlighting main points and important information using extractive and abstractive methods.</li>
+      <li><b>Question Detection &amp; Analysis:</b> Finds, classifies, and analyzes questions (type, complexity, purpose) using regex and NLP rules. Provides detailed breakdowns and context for each question.</li>
+      <li><b>Theme Extraction:</b> Identifies recurring themes and topics in the transcript for deeper content understanding.</li>
+      <li><b>Action Item Extraction:</b> Automatically detects actionable tasks and suggestions from the transcript.</li>
+      <li><b>Sentiment &amp; Emotion Analysis:</b> Assigns sentiment scores and labels, and analyzes emotional spectrum using lexicon-based and context-aware rules.</li>
+      <li><b>Charts &amp; Visual Analytics:</b> Interactive charts and heatmaps provide deep insights into your transcript. See below for details on each chart type:</li>
+    </ul>
+    <hr class="guide-section-divider" />
+    <div class="guide-title"><i>📊</i>Charts &amp; Heatmaps Explained</div>
+    <ul class="feature-list">
+      <li><b>Sentiment Analysis Chart:</b> Pie chart showing the distribution of positive, negative, and neutral sentiments in your transcript. Helps you quickly gauge the overall tone.</li>
+      <li><b>Top Keywords Bar Chart:</b> Bar chart displaying the most frequently used words, highlighting key topics and focus areas in your content.</li>
+      <li><b>Topic Distribution Chart:</b> Doughnut or pie chart visualizing the main topics covered and their relative importance.</li>
+      <li><b>Emotional Spectrum Chart:</b> Bar or radar chart showing the intensity and variety of emotions detected in the transcript.</li>
+      <li><b>Question Types Chart:</b> Bar chart breaking down the types of questions (what, how, why, etc.) asked in the transcript, useful for understanding engagement and inquiry style.</li>
+      <li><b>Question Complexity Chart:</b> Bar or stacked chart analyzing the complexity of questions, from simple to advanced, to assess depth of discussion.</li>
+      <li><b>Linguistic Features Chart:</b> Bar or radar chart visualizing vocabulary richness, unique words, sentence types, and other linguistic metrics.</li>
+      <li><b>Time References Chart:</b> Bar chart showing the distribution of past, present, and future tense references, revealing the temporal focus of the transcript.</li>
+      <li><b>Content Quality Metrics Chart:</b> Wide bar or composite chart aggregating metrics like diversity, emotional range, and analytical depth for a holistic quality score.</li>
+      <li><b>Interactive Dashboard (Plotly):</b> Multi-dimensional interactive chart combining keywords, topics, and sentiment for advanced exploration and filtering.</li>
+      <li><b>Word Cloud:</b> Visual cloud of the most frequent words, with size indicating frequency, for a quick overview of main themes.</li>
+      <li><b>Matrix Heatmap:</b> Color-coded grid showing relationships or co-occurrence between different features (e.g., keywords vs. sentiment), making patterns easy to spot.</li>
+      <li><b>Multi-Feature Heatmaps:</b> Advanced heatmaps visualizing multiple transcript features (e.g., emotion vs. topic, question type vs. complexity) for in-depth analysis.</li>
+    </ul>
+    <hr class="guide-section-divider" />
+    <div class="guide-title"><i>🧮</i>Key Algorithms &amp; Formulas Used</div>
+    <ul class="feature-list">
+      <li><b>Confidence Score:</b> Weighted formula combining transcript length, keyword density, readability, and analysis completeness. Ensures valid transcripts score 90% or higher.</li>
+      <li><b>Summarization:</b> Extractive and abstractive methods using sentence ranking, keyword extraction (TF-IDF), and semantic clustering to generate comprehensive summaries.</li>
+      <li><b>Sentiment Analysis:</b> Uses lexicon-based scoring and context-aware rules to assign an exact sentiment score (0-1), label, and confidence.</li>
+      <li><b>Spam Detection:</b> Keyword matching, frequency analysis, and heuristic scoring to flag likely spam content. Provides spam score and percent for transparency.</li>
+      <li><b>Readability:</b> Flesch Reading Ease and custom metrics to assess how easy the transcript is to read (0-100 scale), with level classification.</li>
+      <li><b>Keyword Extraction:</b> TF-IDF and frequency-based ranking to identify the most important words and phrases.</li>
+      <li><b>Question Detection:</b> Regex and NLP rules to find, classify, and analyze questions (type, complexity, purpose). Includes context and explanation for each question.</li>
+      <li><b>Named Entity Recognition:</b> Pattern matching and dictionary lookups for people, organizations, locations, and dates. Entities are highlighted in the transcript.</li>
+      <li><b>Linguistic Analysis:</b> Calculates vocabulary complexity, unique words, sentence types, tense distribution, and coherence using rule-based parsing.</li>
+      <li><b>Structural Analysis:</b> Analyzes paragraphing, sentence length, and logical flow to assess transcript organization and clarity.</li>
+      <li><b>Theme Extraction:</b> Identifies main themes and recurring topics using clustering and frequency analysis.</li>
+      <li><b>Action Item Extraction:</b> Detects actionable tasks using pattern recognition and context analysis.</li>
+      <li><b>Coherence Score:</b> Measures logical flow and connectivity between sentences using transition word frequency, topic continuity, and structural analysis (0-100 scale).</li>
+      <li><b>Content Quality Metrics:</b> Aggregates diversity, depth, and emotional range using weighted scoring models.</li>
+      <li><b>Filler Word Detection:</b> Regex and frequency analysis to identify and count filler words (e.g., "um", "like").</li>
+      <li><b>Speaking Speed:</b> Calculates words per minute (WPM) based on transcript duration and word count.</li>
+      <li><b>Language Detection:</b> Uses character n-grams and frequency analysis to identify the language of the transcript.</li>
+      <li><b>Domain-Specific Analysis:</b> Applies custom rules and models for specific domains (e.g., healthcare, education) to improve relevance and accuracy.</li>
+      <li><b>Custom Rules:</b> Allows users to define specific rules for analysis and processing based on their needs.</li>
+    </ul>
+    <hr class="guide-section-divider" />
+    <div class="guide-title"><i>✨</i>New &amp; Advanced Features</div>
+    <ul class="feature-list">
+      <li><b>Accessibility:</b> High-contrast mode, keyboard navigation, and screen reader support for inclusive analysis.</li>
+      <li><b>Export &amp; Share:</b> Export results as PDF, CSV, or image. Share analysis via secure link or email.</li>
+      <li><b>Custom Analysis:</b> Define your own rules, keywords, or metrics for tailored transcript insights.</li>
+      <li><b>Real-Time Collaboration:</b> Invite team members to view and annotate transcripts together.</li>
+      <li><b>Domain Adaptation:</b> Switch between healthcare, education, or research modes for context-aware analysis.</li>
+      <li><b>Interactive Help:</b> Step-by-step walkthroughs and tooltips for every feature.</li>
+      <li><b>Data Privacy:</b> All analysis runs locally in your browser—no transcript data leaves your device.</li>
+      <li><b>Mobile Friendly:</b> Responsive design for seamless use on phones and tablets.</li>
+    </ul>
+    <div class="guide-tip">
+      <b>Tip:</b> Click the tabs to switch between input modes, use the controls to process, summarize, or analyze your content, and explore the new analysis sections for deeper insights. For more help, contact the developer.<br>
+      <span style="color:#2563eb;font-weight:600;">Try the new features above for an even richer experience!</span>
+    </div>
+  </div>
+</body>
+</html>
